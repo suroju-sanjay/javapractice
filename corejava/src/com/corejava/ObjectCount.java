@@ -17,8 +17,7 @@ public class ObjectCount {
 		ObjectCount obj5=new ObjectCount();
 		
 		System.out.println("number of objects created :"+ count);
-		
-
+	
 	}
 
 }
